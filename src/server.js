@@ -147,7 +147,7 @@ const sessions = new Map();
 const subscribers = new Map();
 const searchCounters = new Map();
 const events = [];
-const limiterThreshold = 500;
+const limiterThreshold = 5;
 const limiterWindowMs = 30_000;
 
 function randomId(prefix, bytes = 8) {
